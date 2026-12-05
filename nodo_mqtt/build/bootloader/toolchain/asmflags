@@ -1,0 +1,5 @@
+"-specs=C:/Users/gasto/Downloads/clase-6-20261201/app 6/nodo_mqtt/build/bootloader/specs/picolibc.specs"
+-mlongcalls
+-fno-builtin-memcpy
+-fno-builtin-memset
+-fno-builtin-bzero
